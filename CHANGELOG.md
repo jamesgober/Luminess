@@ -6,6 +6,13 @@ All notable changes to `luminess` are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.10.3] - 2026-12-03
+
+### Changed
+
+- Allow web-net 0.13. The `web-net` feature accepts `>=0.10.1, <0.14`; the
+  `Render` trait is the same throughout.
+
 ## [0.10.2] - 2026-12-03
 
 ### Changed
