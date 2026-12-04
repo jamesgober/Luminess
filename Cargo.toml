@@ -3,7 +3,7 @@
 # =============================================================================
 [package]
 name    = "luminess"
-version = "0.10.3"
+version = "0.10.4"
 
 # Minimum Supported Rust Version (MSRV)
 rust-version = "1.85"
@@ -54,9 +54,9 @@ web-net = ["dep:web-net"]
 [dependencies]
 # None by default. The optional `web-net` feature adds the web framework
 # Luminess plugs into; the default build depends on nothing.
-# web-net 0.10.1 to 0.13: the Render trait is the same in all of them. CI
+# web-net 0.10.1 to 0.14: the Render trait is the same in all of them. CI
 # tests the oldest and the newest.
-web-net = { version = ">=0.10.1, <0.14", optional = true, default-features = false }
+web-net = { version = ">=0.10.1, <0.15", optional = true, default-features = false }
 
 
 # DEV DEPENDENCIES
