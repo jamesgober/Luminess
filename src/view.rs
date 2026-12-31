@@ -299,13 +299,12 @@ impl<T: ToValue, const N: usize> ToValue for [T; N] {
 
 impl<T: ToValue> List for Vec<T> {
     fn len(&self) -> usize {
-        self.as_slice().len()
+        Vec::len(self)
     }
 
     fn get(&self, index: usize) -> Value<'_> {
-        self.as_slice()
-            .get(index)
-            .map_or(Value::Absent, ToValue::to_value)
+        // Spelled out: a bare `self.get` would resolve to this method.
+        <[T]>::get(self, index).map_or(Value::Absent, ToValue::to_value)
     }
 }
 
